@@ -29,4 +29,6 @@ done
 
 echo "]" >> result.json
 
-echo "result=$(cat result.json)" >> $GITHUB_OUTPUT
+JSON=$(tr -d '\n' < result.json)
+
+echo "result=$JSON" >> "$GITHUB_OUTPUT"
